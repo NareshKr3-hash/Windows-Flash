@@ -1,4 +1,4 @@
-Windows Flash 0.9.4 | Single EXE • Windows 10 and 11 x64
+﻿Windows Flash 0.9.4 | Single EXE • Windows 10 and 11 x64
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
 Download WindowsFlash.exe and open it from a local folder or USB drive. You need .NET Framework 4.8 or later. No setup is required to run it.
@@ -10,7 +10,8 @@ Choose Install on this PC to install or update Windows Flash for the current acc
 
 This unsigned preview can help investigate a slow PC, high resource use, startup delays and low disk space. It cannot diagnose every freeze or crash. Review every fix and back up important data. Standard cleanup can permanently delete files. Cache recovery covers supported Reset actions only.
 
-Check for updates in About. Share the official download link only. Review the included license and privacy notice.
+Check for updates in About. Build 0.9.4.1 allows up to 45 seconds to connect on slow networks. If the first 0.9.4 preview times out, download the current file again. Share the official download link only. Review the included license and privacy notice.
 https://github.com/NareshKr3-hash/Windows-Flash/releases/latest
 Naresh Kumar, Bangalore, India
 cybernaresh180@gmail.com
+
