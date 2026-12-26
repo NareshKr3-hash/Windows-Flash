@@ -43,9 +43,11 @@ Recovery copies, driver backups, exported reports and system changes can remain 
 
 ## Updates and installation
 
-**Build 0.9.4.2** keeps **Fix selected** visible as you scroll through the scan report. Download the latest EXE again if you have 0.9.4. The title and update checker still show 0.9.4. Check **Properties → Details → File version** to confirm the patch.
+**Version 0.9.4.3** adds four-part version numbers and in-app updates. Windows Flash is free to use. No sign-in or scripts are required. Scan results stay on your PC. [See how to get started](https://nareshkr3-hash.github.io/Windows-Flash/#how).
 
-Open **About Windows Flash → Check for updates** for a manual version check. To upgrade an installed copy, close it, run the new download and choose **Install on this PC**. For standalone use, open the new EXE. If an older bookmark ends in WindowsFlashSetup.exe, use the download link above.
+**Using 0.9.4.2 or earlier?** Download WindowsFlash.exe once from the official site. Close the old app. For standalone use, open the new EXE. To upgrade an installed copy, choose **Install on this PC** in the new download.
+
+**For future updates**, open **Updates & license → Check for updates**. If a newer release is available, choose **Update**. Windows Flash verifies the download against a signed update manifest before asking you to restart your standalone copy or open the upgrade wizard. Standalone updates require a writable folder.
 
 This is an **unsigned preview**. Verify the download source and [SHA-256 checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt). Do not disable Windows security protections. GitHub’s automatic source archives contain this public documentation and screenshot. Use the EXE to run the application.
 

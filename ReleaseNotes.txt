@@ -1,15 +1,4 @@
-Windows Flash 0.9.4.2 | Single EXE • Windows 10 and 11 x64
-
-**What changed**  
-Fix selected stays visible below the scan report as you scroll. App health is read-only. Use Copy findings there or App cache & recovery to reset supported caches.
-
-**Updating from 0.9.4**  
-Download WindowsFlash.exe again to get this patch. The app and its update checker show 0.9.4. Right-click the EXE and open Properties → Details to verify file version 0.9.4.2.
-
-**First run and SmartScreen**  
-This preview is unsigned. Before running it, verify the SHA-256 hash against SHA256SUMS.txt from this release. If SmartScreen only reports an unrecognized app, the hash matches and you trust the download, select More info, confirm WindowsFlash.exe and choose Run anyway if offered. Stop if Windows detects malware, a policy blocks the file, the hash differs or you are unsure. Keep security protections enabled.
-
-[Step-by-step SmartScreen instructions](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen)
+Windows Flash 0.9.4.3 | Single EXE • Windows 10 and 11 x64
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
 Download WindowsFlash.exe and open it from a local folder or USB drive. You need .NET Framework 4.8 or later. No setup is required to run it.
@@ -21,7 +10,7 @@ Choose Install on this PC to install or update Windows Flash for the current acc
 
 This unsigned preview can help investigate a slow PC, high resource use, startup delays and low disk space. It cannot diagnose every freeze or crash. Review every fix and back up important data. Standard cleanup can permanently delete files. Cache recovery covers supported Reset actions only.
 
-Share the official download link only. Review the included license and privacy notice.
+Open Updates & license, choose Check for updates and select Update if a newer version is available. Approve the verified download to restart the standalone app or open Setup for the installed edition. This build uses four-part versions. Older releases need one manual download. This version keeps Fix selected visible below the scan report. Select all to copy in App health only selects findings for the clipboard. Use App cache & recovery to reset supported caches. Share the official download link only. Review the included license and privacy notice.
 https://github.com/NareshKr3-hash/Windows-Flash/releases/latest
 Naresh Kumar, Bangalore, India
 cybernaresh180@gmail.com
