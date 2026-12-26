@@ -1,60 +1,60 @@
 # Windows Flash
 
-**Slow Windows PC? Long startup? Apps keep freezing or crashing?** Start with a single scan to see what runs at sign-in, which apps are using resources, how much space you could recover, and whether Windows Update offers drivers for your devices.
+**Slow startup, a full drive, or apps that keep freezing?** Scan your Windows PC, find out what’s using its resources, and review each change before it runs.
 
-**[Download WindowsFlash.exe](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe)** · [Latest release and checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest) · [License](EULA.txt) · [Privacy](Privacy.txt)
+**[Download WindowsFlash.exe](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe)** · [First-run guide](https://nareshkr3-hash.github.io/Windows-Flash/#how) · [Release notes and checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest)
 
-Windows 10 and 11 x64 · .NET Framework 4.8 or later · Run directly from a folder or USB drive · Optional installation
+Free to use · No sign-in · No usage tracking · Run from a folder or USB drive · Optional installation
 
-## Start with the problem you see
+## What’s new in v1.0.0.8
 
-| What’s happening? | Where to look in Windows Flash |
+- **One EXE** chooses the correct runtime for 32-bit or 64-bit Windows. Lightweight mode starts checked on 32-bit Windows and PCs with up to 4 GB of usable RAM. You can change it at launch.
+- **Select recommended** picks eligible Windows caches, closed-browser caches and supported app cache resets. You still review and confirm changes. Temporary files, the Recycle Bin, system cleanup, closing apps and disabling startup entries stay manual.
+- **Install all** in Maintenance groups eligible Windows updates. **Update all** in Driver center groups eligible drivers. Both leave optional and review-only offers out. Firmware stays review-only.
+- **Driver backups and restore** let you review a previous version for one device. Windows Flash now checks the active driver directly with Windows to avoid showing a stale version after a change.
+
+## Start with what’s happening
+
+| What you notice | Where to start |
 | --- | --- |
-| My system is slow after I sign in | **Startup apps** shows programs that start with Windows. Turn off optional entries individually and compare the next sign-in. |
-| My laptop freezes or takes ages to respond | **Overview** shows CPU, memory and storage use. Check **Running apps** for high CPU or memory usage and save your work before closing anything. |
-| An app keeps crashing | Check **Driver center** for relevant Windows Update offers. For supported apps, **App cache & recovery** can reset a recognized graphics or compiled-code cache and keep a recovery copy. |
-| My C drive is almost full | **Disk cleanup** estimates temporary files and browser caches. **File finder** helps you review large and duplicate files in a folder you choose. |
-| A removed app still tries to start | **App health** flags missing launch targets, possible leftover folders and registry entries for read-only review. |
-| I want to remove an unused program | **Uninstall apps** starts its uninstaller from Windows Flash. Some vendors open a separate wizard. |
+| Windows is slow after sign-in | Open **Startup apps**. Turn off an optional app, then compare your next sign-in. You can turn it back on. |
+| Your PC freezes or takes a long time to respond | Check **Running apps**. In **Maintenance**, record 30 seconds during a slowdown and compare the same workload after making one change. |
+| A program keeps crashing | Check for a relevant driver update. For supported closed apps, **App cache & recovery** lets you move a rebuildable cache into recovery and restore it later. |
+| Your drive is almost full | Review **Disk cleanup** and use **File finder** to locate large or duplicate files. **Uninstall apps** opens the selected program’s uninstaller. |
+| A driver update caused a problem | Open **Driver center → Restore drivers** using the account that approved the update. Review the installed and saved versions before restoring. |
 
-A slow PC can have more than one cause. These checks can give you leads when Windows keeps crashing, but they cannot diagnose every freeze, blue screen or hardware fault. A missing entry alone does not prove the cause.
+The scan can help narrow down a slowdown. It cannot determine the cause of every freeze, crash or hardware failure.
 
-## One download, two ways to work
+## First scan
 
-![Windows Flash startup screen with Standard and Technician choices](modes.png)
+1. Open **WindowsFlash.exe**. For your own PC, choose **Start Standard**. Review the license and accept it if you agree.
+2. Select **Scan my PC**. Read the report and choose individual fixes or **Select recommended**.
+3. Select **Fix selected** to review and confirm. Registry findings are read-only. Back up important files first because regular cleanup can permanently delete files.
 
-- **Standard** remembers your layout and maintenance history for your Windows account. Use it on your own desktop or laptop.
-- **Technician** keeps service notes in memory. Run a scan on a PC you are authorized to service, then choose **Service report → Export report** to save a text summary. Close the app to clear the session. Review exported reports for personal details before sharing.
+![Windows Flash offering Lightweight mode on a 2.5 GB Windows 10 test PC](modes.png)
 
-Recovery copies, driver backups, exported reports and system changes can remain on the serviced PC in either mode. No background monitoring service or automatic startup entry is installed.
+**Standard** keeps preferences and maintenance history locally. **Technician** clears session notes at exit. Export a service report before closing if needed. Changes, saved reports, backups and recovery files can remain on the PC in both modes.
 
-## Your first scan
+## Updates and recovery
 
-1. Open **WindowsFlash.exe**, choose a mode and review the license. The application runs without setup.
-2. Choose **Scan my PC**. Read the findings and select only the changes you understand. Fixes start unchecked.
-3. Choose **Fix selected** and review the confirmation. **App health** findings can be copied for review. They never trigger registry cleanup.
-4. Want a Start menu shortcut? Choose **Install on this PC** in the top bar. Setup is included in the same file.
+- **Already using v0.9.4.3 or later?** Open **Updates & license → Check for updates** and choose **Update**. A standalone copy needs a writable folder. If you have an older release, close it and open the new download. Choose **Install on this PC** for an optional per-user installation or upgrade.
+- **Drivers** are backed up and verified before installation. If an export times out, the batch stops before installing drivers. Restore requires the original device, a newer installed version, a verified backup and the matching package still in Windows. It does not create a Windows restore point. Some changes need administrator approval or a restart.
+- **Performance** can restore the latest saved profile or power-plan change. Supported cache resets have their own recovery copies. Discarding a recovery copy, ordinary cleanup and Windows updates are outside profile recovery.
 
-**Before making changes:** Back up important files. Standard cleanup can permanently delete files. **Reset** keeps supported app caches in recovery until you discard them. Driver changes may require administrator permission or a restart.
+## Compatibility and verification
 
-## First run and SmartScreen
+Designed for Windows 10 (x86 or x64) and Windows 11 (x64) with .NET Framework 4.8 or later. The Windows 10 x64 VM test covered installation, Lightweight mode, a real offline virtual display driver change, cancellation and restore across a restart. The 32-bit components passed under WOW64. Native 32-bit Windows and live Windows Update installations remain unverified for this build.
 
-[View the step-by-step SmartScreen guide](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen). If the SHA-256 matches the official release, you trust the download and Windows only reports an unrecognized app, select **More info**, confirm **WindowsFlash.exe** and choose **Run anyway** if offered. Stop if a threat is detected, policy blocks the file or you are unsure.
+This is an **unsigned preview**. The in-app updater verifies a signed update manifest. The EXE itself has no publisher signature. See the [illustrated SmartScreen guide](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen) and [checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt). Stop if Windows reports a threat or you’re unsure.
 
-## Updates and installation
+Windows Flash keeps scan results on the PC. Downloads, update checks and Windows services can contact GitHub or Microsoft. Read the [privacy notice](Privacy.txt) and [license](EULA.txt).
 
-**Version 0.9.4.3** adds four-part version numbers and in-app updates. Windows Flash is free to use. No sign-in or scripts are required. Scan results stay on your PC. [See how to get started](https://nareshkr3-hash.github.io/Windows-Flash/#how).
-
-**Using 0.9.4.2 or earlier?** Download WindowsFlash.exe once from the official site. Close the old app. For standalone use, open the new EXE. To upgrade an installed copy, choose **Install on this PC** in the new download.
-
-**For future updates**, open **Updates & license → Check for updates**. If a newer release is available, choose **Update**. Windows Flash verifies the download against a signed update manifest before asking you to restart your standalone copy or open the upgrade wizard. Standalone updates require a writable folder.
-
-This is an **unsigned preview**. Verify the download source and [SHA-256 checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt). Do not disable Windows security protections. GitHub’s automatic source archives contain this public documentation and screenshot. Use the EXE to run the application.
-
-## Support and ownership
+## Support
 
 Naresh Kumar · Bangalore, India · cybernaresh180@gmail.com
 
-When reporting an issue, include your Windows version, Windows Flash version, mode and the action that triggered it. Keep private paths, account details and personal reports out of public issues.
+Include your Windows version, Windows Flash version, mode and the action that triggered the issue. Keep private paths, credentials and personal reports out of public issues.
+
+This repository contains release information, notices and a screenshot. GitHub’s automatic source archives contain those public files. Use **WindowsFlash.exe** to run the app.
 
 Copyright © 2026 Naresh Kumar. All rights reserved. Share the official download link. Redistribution, resale, repackaging and rebranding require prior written permission. Third-party rights and mandatory legal exceptions are preserved. Windows Flash is independent and is not affiliated with Microsoft.

@@ -1,19 +1,43 @@
-Windows Flash 0.9.4.3 | Single EXE • Windows 10 and 11 x64
+Windows Flash 1.0.0.8 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-Download WindowsFlash.exe and open it from a local folder or USB drive. You need .NET Framework 4.8 or later. No setup is required to run it.
+Driver center now checks the active driver directly with Windows before backup and after restore. This fixes a delay that could show the previous driver version after a successful change.
 
-Standard remembers this Windows account’s layout and maintenance history.
-Technician keeps service notes and layout changes in memory. Open Service report to export a text summary. Close the app to clear the session. Recovery files, driver backups and reports you save remain on the PC. System changes persist in both modes.
+One WindowsFlash.exe runs at the native bitness of Windows. The same download includes a per-user installer. Both options require .NET Framework 4.8 or later.
 
-Choose Install on this PC to install or update Windows Flash for the current account. The setup wizard is included in the download. Close any earlier installed copy before upgrading. Choose a mode each time you start Windows Flash.
+Lightweight mode is preselected on 32-bit Windows and PCs with 4 GB of usable RAM or less. You can change it before starting Standard or Technician. It refreshes the dashboard every five seconds, simplifies graphics, skips live GPU tracking and shows 25 apps per page in Uninstall apps. It does not change Windows settings.
 
-This unsigned preview can help investigate a slow PC, high resource use, startup delays and low disk space. It cannot diagnose every freeze or crash. Review every fix and back up important data. Standard cleanup can permanently delete files. Cache recovery covers supported Reset actions only.
+If you cancel an app update after downloading it, you can try the same release again without restarting Windows Flash.
 
-Open Updates & license, choose Check for updates and select Update if a newer version is available. Approve the verified download to restart the standalone app or open Setup for the installed edition. This build uses four-part versions. Older releases need one manual download. This version keeps Fix selected visible below the scan report. Select all to copy in App health only selects findings for the clipboard. Use App cache & recovery to reset supported caches. Share the official download link only. Review the included license and privacy notice.
-https://github.com/NareshKr3-hash/Windows-Flash/releases/latest
+In Disk cleanup, use Select all beside Clean selected to check eligible temporary files, closed browser caches, Windows caches, old Windows updates and Delivery Optimization. Review the categories before confirming permanent cleanup. The Recycle Bin stays manual. Select all caches in App cache & recovery controls Reset selected separately.
+
+In Driver center, choose Restore drivers to compare saved and installed versions. Restore is optional and applies to one device after review and administrator approval. Flash does not request a Windows restore point. If a backup export takes more than two minutes, Flash stops before installing any driver.
+
+Restore requires a backup from v1.0.0.5 or later, the original device with a newer driver, and the same driver package still in Windows. Use the account that approved the update. Older backups are left untouched. If a restart is needed, restart when ready and refresh the list.
+
+In Driver center, choose Update all to review eligible non-optional drivers. Flash must verify backups of all selected drivers before it installs the first one. Optional offers stay individual. Firmware and drivers that cannot be backed up, including extensions, stay review-only. Backups are stored in %LOCALAPPDATA%\WindowsFlash\Backups for the approving account. A backup does not guarantee recovery.
+
+In Maintenance, choose Check now, then Install all to review eligible Windows updates together. Optional updates, review-only items and drivers stay out of the batch. If Windows requires a restart, save your work, restart when ready and check again for remaining updates.
+Select recommended beside Scan again checks rebuildable Windows caches, closed browser caches and recoverable app caches. Review the list with Fix selected. Temporary files, Recycle Bin contents, system cleanup, startup changes and closing apps stay manual.
+
+Start with Scan my PC. Review the report before you approve any changes.
+
+Maintenance
+• Check Microsoft Defender status. Quick scan is offered when the active provider supports it. Defender can respond to threats based on existing policies.
+• Measure a slowdown for 30 seconds, make one change and repeat the same workload. Review sampled CPU, memory, disk and app activity alongside available paging, boot and processor data.
+• Check for Windows software updates and install eligible offers together or individually. Driver center handles driver updates. Some offers require another license or installer and remain read-only.
+• Check the Windows image and protected files. DISM and SFC repairs require separate confirmation. Back up important files first.
+• Installed Standard copies can opt into a weekly reminder. Windows asks before a scan. Maintenance never schedules automatic fixes or a restart.
+
+Performance and recovery
+• Review the exact changes in a profile or power plan before applying it. Restore previous settings undoes the most recent saved change first.
+• Reverse sign-in changes in Startup apps. Use Disk cleanup to restore supported saved app caches.
+• Regular cleanup can permanently remove files. Restarting, drive optimization, repairs and Windows updates are outside profile recovery.
+
+Standalone and installed copies
+Run WindowsFlash.exe from a local folder or USB drive. Select Install on this PC for a per-user install. Standard stores preferences and history locally. Technician session notes are cleared at exit. Export your service report before closing. Backups, recovery files, exported reports and system changes can remain.
+
+This unsigned local build requires .NET Framework 4.8 or later. The signed update manifest verifies Windows Flash packages separately from Windows publisher trust. No performance increase is guaranteed.
+
 Naresh Kumar, Bangalore, India
 cybernaresh180@gmail.com
-
-
-
