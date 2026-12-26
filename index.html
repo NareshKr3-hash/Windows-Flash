@@ -24,8 +24,8 @@
 <div class="badge"><i></i>Windows 10 &amp; 11 <b>•</b> 64-bit</div>
 <h1>Give your PC a<br><em>fresh start.</em></h1>
 <p>Slow startup, freezing apps or a full drive? Scan your PC and choose what to fix.</p>
-<a class="cta" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download Windows Flash</a>
-<div class="meta">Free preview <b>•</b> One EXE <b>•</b> No install required</div><a class="run-help" href="#smartscreen">Seeing “Windows protected your PC”? View first-run steps →</a>
+<a id="download" class="cta" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download Windows Flash</a>
+<div class="meta">Free <b>•</b> No sign-in <b>•</b> No usage tracking</div><a class="run-help" href="#smartscreen">Seeing “Windows protected your PC”? View first-run steps →</a>
 </div>
 <img src="power.svg" class="power" width="620" height="570" alt="" fetchpriority="high">
 </div></section>
@@ -39,10 +39,19 @@
 <article><div class="icon c5"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 7h12l-1 14H7L6 7ZM4 7h16M9 7V3h6v4m-5 4v6m4-6v6"/></svg></div><h3>Remove unused apps</h3><p>Review installed programs and start their uninstallers from one place.</p></article></div>
 </section>
 <section id="how"><div class="wrap block">
-<div class="heading"><span>How it works</span><h2>You decide what changes.</h2></div>
-<ol><li><h3>Open the EXE</h3><p>Run WindowsFlash.exe from a folder or USB drive. You’ll need .NET Framework 4.8 or later on 64-bit Windows 10 or 11.</p></li>
-<li><h3>Scan your PC</h3><p>Choose a mode and select <strong>Scan my PC</strong>. Review the report, including disk usage and apps that launch at sign-in.</p></li>
-<li><h3>Choose your fixes</h3><p>All fixes start unchecked. Pick the changes you want, then review and confirm <strong>Fix selected</strong>. Registry findings stay read-only.</p></li></ol>
+<div class="heading"><span>How it works</span><h2>You decide what changes.</h2>
+<p>Windows Flash is free. No sign-in, installation or scripts required.</p></div>
+<ol>
+<li><h3>Download and open</h3><p>Click <a href="#download">Download Windows Flash</a> at the top of this page. Open <strong>File Explorer</strong>, click <strong>Downloads</strong> and double-click <strong>WindowsFlash.exe</strong>. Windows may hide the .exe ending.</p></li>
+<li><h3>Scan your PC</h3><p>For your own PC, click <strong>Start Standard</strong>. Read the license and click <strong>I accept the license</strong> if you agree. Click <strong>Scan my PC</strong> and wait for your report.</p></li>
+<li><h3>Choose your fixes</h3><p>Tick only the changes you want. Click <strong>Fix selected</strong> at the bottom of the report, then review and confirm. Leave anything you’re unsure about unchecked.</p></li>
+</ol>
+<details id="smartscreen"><summary>Seeing “Windows protected your PC”?</summary>
+<p>This preview is unsigned, so Windows may show “Unknown publisher”. If you received the file from someone else, close the warning and download a fresh copy from this page.</p>
+<p>If Windows only says the app is unrecognized and you trust the download, click <strong>More info</strong>. Check that the app is <strong>WindowsFlash.exe</strong>. Choose <strong>Run anyway</strong> if offered, then continue with step 2.</p>
+<p><strong>Stop if Windows reports a threat or you’re unsure.</strong> Choose <strong>Don’t run</strong>. If your organization blocks the app or the option is missing, contact your administrator. Keep Windows security protections on.</p>
+</details>
+<p class="local-note"><strong>Your scan results stay on your PC.</strong> Windows Flash doesn’t collect usage analytics or upload your reports.</p>
 </div></section>
 <section id="modes" class="wrap block split"><div><span>Two modes</span><h2>Your PC or a service visit?</h2><h3>Standard</h3><p>Keep your preferred layout and maintenance history on your own Windows account.</p><h3>Technician</h3><p>Work on a PC you’re authorized to service. Export a report if needed. Session notes clear when you close the app.</p></div>
 <img src="modes.png" width="710" height="420" loading="lazy" alt="Windows Flash mode chooser with Standard and Technician options"></section>
@@ -50,14 +59,12 @@
 <details><summary>Do I need to install Windows Flash?</summary><p>No. Open WindowsFlash.exe from your Downloads folder or a USB drive. If you want a Start menu shortcut, choose Install on this PC in the app. The setup wizard is included.</p></details>
 <details><summary>Can it fix a PC that keeps freezing or crashing?</summary><p>A scan can point to high resource use, low disk space or available driver updates. It can’t diagnose every crash, blue screen or hardware fault. Review each finding before you make a change.</p></details>
 <details><summary>What can I undo?</summary><p>You can re-enable startup apps and restore supported cache resets while the recovery copy exists. Regular cleanup and discarding a recovery copy can permanently remove files. Back up important data first.</p></details>
-<details><summary>What stays on the computer?</summary><p>Standard mode saves preferences and maintenance history locally. Technician mode keeps its notes in memory until you exit. Recovery files, driver backups, exported reports and system changes can remain in both modes.</p></details>
-<details id="smartscreen"><summary>How do I run Windows Flash if SmartScreen appears?</summary>
-<p>This preview is unsigned. Windows may show “Windows protected your PC” and list an unknown publisher.</p>
-<p><strong>1. Verify the download.</strong> Use the official download above. Open PowerShell in the folder where you saved the file and run this command, adjusting the filename if needed.</p>
+<details><summary>What do I need to run Windows Flash?</summary><p>You’ll need 64-bit Windows 10 or 11 with .NET Framework 4.8 or later. You can also run Windows Flash directly from a USB drive.</p></details>
+<details><summary>Does Windows Flash collect my data?</summary><p>There’s no account, advertising or usage tracking. Windows Flash reads system information on your PC to create your report. Standard mode saves your preferences and maintenance history locally. Technician mode clears session notes when you exit. Backups, recovery files and reports you save can remain on the PC.</p><p>Downloads and update checks can contact GitHub or Windows Update. Those services may receive network information such as your IP address. <a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Read the privacy notice</a>.</p></details>
+<details id="checksum"><summary>Optional • How can I verify the download?</summary>
+<p>You can compare the file’s digital fingerprint with the one published on GitHub. Open PowerShell in the folder where you saved the file and run this command, adjusting the filename if needed.</p>
 <p><code>(Get-FileHash -LiteralPath .\WindowsFlash.exe -Algorithm SHA256).Hash</code></p>
-<p>Compare every character with the WindowsFlash.exe entry in the <a href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt">latest SHA-256 checksums</a>. A match confirms the file matches the release. It cannot guarantee safety.</p>
-<p><strong>2. Review the warning.</strong> If the hash matches and you trust the file, double-click it. If SmartScreen only says the app is unrecognized, select <strong>More info</strong>, confirm the app name is <strong>WindowsFlash.exe</strong>, then choose <strong>Run anyway</strong> if offered.</p>
-<p><strong>When to stop.</strong> Choose <strong>Don’t run</strong> if the hash differs, Windows detects malware or you’re unsure. If the option is missing or your organization blocks the app, contact your administrator. Keep Windows security protections enabled.</p>
+<p>Compare the result with the WindowsFlash.exe entry in the <a href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt">latest SHA-256 checksums</a>. If they differ, don’t run the file. A match confirms you have the published file but cannot guarantee safety.</p>
 </details>
 </section></main>
 <footer><div class="wrap"><div class="links"><a href="#top" class="brand"><img width="32" height="32" src="flash.svg" alt="">Windows Flash</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/EULA.txt">License</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Privacy</a><a href="mailto:cybernaresh180@gmail.com">Support</a><a href="https://github.com/NareshKr3-hash/Windows-Flash">GitHub ↗</a></div>
