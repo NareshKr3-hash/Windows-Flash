@@ -1,0 +1,29 @@
+﻿WINDOWS FLASH | END USER LICENSE AGREEMENT
+Preview terms 1.0 for the installed and portable editions
+
+Please read before installing or using Windows Flash. The licensor is Naresh Kumar, Bangalore, India. Contact cybernaresh180@gmail.com for license questions. By choosing "I accept" you agree to these terms. If you disagree, decline and close Setup or the app. If accepting for an organization, you must have authority to bind it.
+
+1. Permission to use
+The licensor gives you a nonexclusive, royalty-free right to install, run and evaluate this preview on Windows computers you own or have permission to maintain, including authorized client devices. You may keep backup copies. You may share complete, unchanged preview copies with these terms and notices intact, free of charge. Each user must accept the terms. No ownership of the software transfers to you.
+
+2. Authorized use
+Do not use Windows Flash to access or change a computer without authorization. Do not misrepresent its source, remove rights notices, sell copies or distribute modified versions without permission. These restrictions do not limit rights that applicable law grants you. Third-party components and drivers remain subject to their own terms.
+
+3. Important risks and your choices
+This is preview software. Results may be incomplete or incorrect. A finding alone does not mean a file or setting is safe to remove. Review each change and save your work. Back up important files and have a recovery plan before changing a system. Only proceed if you understand the action and have permission.
+
+Cleanup and uninstall operations can permanently remove files, settings and software. Emptying the Recycle Bin can affect multiple drives. Closing apps can lose unsaved work. Startup changes can affect sign-in. Driver updates can interrupt networking, require a restart, cause incompatibility or prevent normal startup. Some operations affect other users. App cache recovery applies only to supported Reset operations. Saved copies can become unusable. Discard is permanent. No complete rollback is promised.
+
+4. Data and connections
+Read the included Privacy Notice for local storage, Windows services and optional update checks. Protect any reports and recovery copies you share. Uninstalling the app does not undo previous actions or automatically erase saved data.
+
+5. Warranty and liability
+To the extent permitted by applicable law, this preview is supplied as available and as is, without additional express or implied warranties of fitness, merchantability or uninterrupted operation. No particular performance improvement, compatibility, error-free scan or recovery result is promised.
+
+To the extent permitted by applicable law, the licensor is not liable for indirect or consequential losses, lost profits or business interruption resulting from use of the preview. This does not exclude liability for fraud, deliberate misconduct, gross negligence, death or personal injury caused by negligence, or any other liability that cannot lawfully be excluded. Your mandatory consumer rights, statutory remedies and rights to bring claims in competent courts remain intact.
+
+6. Duration and changes
+You may end this license by stopping use and removing your copies. Permission ends for a material breach that you fail to remedy within a reasonable time after notice. Terms on ownership, liability and mandatory rights continue where applicable. Revised terms will be presented for acceptance before they apply. If a provision is unenforceable, the remaining terms continue to the extent permitted by law.
+
+For licensing, privacy or support inquiries, contact Naresh Kumar at cybernaresh180@gmail.com. Windows Flash is an independent tool. Microsoft and device manufacturers do not sponsor or endorse it.
+
