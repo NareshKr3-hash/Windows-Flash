@@ -1,13 +1,16 @@
 WINDOWS FLASH | PRIVACY NOTICE
-Preview 0.9.3
+Preview 0.9.4
 
 Windows Flash reads system and device details, running processes, installed programs, startup items, selected registry information, file metadata and cache data locally. Duplicate detection and cache verification can read file contents for hashing. Scans may reveal personal file names, paths or app names. Review reports before sharing.
 
-Preferences, license acceptance, maintenance history, driver exports and cache recovery data may remain under %LOCALAPPDATA%\WindowsFlash for this Windows account. Setup records acceptance of the license under your Windows account. Copy selected puts the selected findings, including any local paths, on the Windows clipboard. Clipboard history or synchronization may retain them if enabled. Recovery copies may contain sensitive data. Uninstalling leaves these files in place. Use Restore or Discard in Disk cleanup before removing any saved files you still need. Removing the data folder yourself can permanently erase backups and history.
+Standard mode stores layout preferences, license acceptance and maintenance history under %LOCALAPPDATA%\WindowsFlash for this account. Technician mode keeps its session history and layout choices in memory and does not read Standard maintenance history or save a new license receipt. You can save a service report to a location you select. Reports can include app names, paths, scan summaries and maintenance results. Keep them private.
+
+Both modes can access shared recovery copies. Driver backups and cache recovery files remain under %LOCALAPPDATA%\WindowsFlash. Windows and other applications can retain their own activity records. If you choose installation, Windows Flash extracts its bundled installer to a temporary directory and attempts to remove it after Setup finishes. Setup records acceptance of the license under your Windows account. Copy selected puts the selected findings, including any local paths, on the Windows clipboard. Clipboard history or synchronization may retain them if enabled. Recovery copies may contain sensitive data. Uninstalling preserves local backups and history. Use Restore or Discard in Disk cleanup before removing any saved files you still need. Removing the data folder yourself can permanently erase backups and history.
 
 The app does not include advertising or an analytics service. Driver checks, downloads and installations use Windows Update and your configured Windows services. Windows and vendor uninstallers or installers may make their own network requests under their own policies. If .NET is missing, Setup can retrieve it from Microsoft after confirmation. Opening a local release file checks its version on this PC. A build configured for online version checks contacts its release host only when you ask. Network services may receive normal request information such as your IP address. This preview checks https://raw.githubusercontent.com/NareshKr3-hash/Windows-Flash/main/version.txt when you select Check for updates. GitHub processes this request under its own privacy policy at https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
 
 For privacy or data handling questions, contact Naresh Kumar, Bangalore, India at cybernaresh180@gmail.com. Do not send sensitive logs, recovery data or credentials with a support request.
+
 
 
 

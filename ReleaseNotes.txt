@@ -1,16 +1,16 @@
-Windows Flash 0.9.3 | x64 preview
+Windows Flash 0.9.4 | Single EXE • Windows 10 and 11 x64
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-Download WindowsFlashSetup.exe for Windows 10 or 11 x64 with .NET Framework 4.8 or newer. Close Windows Flash before upgrading. The installer preserves local preferences, history and recovery data.
+Download WindowsFlash.exe and open it from a local folder or USB drive. You need .NET Framework 4.8 or later. No setup is required to run it.
 
-Select all in Free up space selects just that section. In App cache & recovery, Select all includes only eligible cache resets. Review the list before confirming Fix selected. Reset keeps the original until you discard it. Standard cleanup can permanently delete files.
+Standard remembers this Windows account’s layout and maintenance history.
+Technician keeps service notes and layout changes in memory. Open Service report to export a text summary. Close the app to clear the session. Recovery files, driver backups and reports you save remain on the PC. System changes persist in both modes.
 
-App health remains read-only. Select groups to copy findings to the clipboard. Review paths for personal information before sharing. This selection never applies fixes.
+Choose Install on this PC to install or update Windows Flash for the current account. The setup wizard is included in the download. Close any earlier installed copy before upgrading. Choose a mode each time you start Windows Flash.
 
-This release is distributed only through the installer. Share the official download link. The updated license prohibits unauthorized redistribution, resale and rebranding. Review the license and privacy notice before installation.
+This unsigned preview can help investigate a slow PC, high resource use, startup delays and low disk space. It cannot diagnose every freeze or crash. Review every fix and back up important data. Standard cleanup can permanently delete files. Cache recovery covers supported Reset actions only.
 
-Unsigned preview. Verify the source and back up important data before applying changes. Do not disable Windows security protections.
-
-Official releases https://github.com/NareshKr3-hash/Windows-Flash/releases
+Check for updates in About. Share the official download link only. Review the included license and privacy notice.
+https://github.com/NareshKr3-hash/Windows-Flash/releases/latest
 Naresh Kumar, Bangalore, India
-Support cybernaresh180@gmail.com
+cybernaresh180@gmail.com
