@@ -25,7 +25,7 @@
 <h1>Give your PC a<br><em>fresh start.</em></h1>
 <p>Slow startup, freezing apps or a full drive? Scan your PC and choose what to fix.</p>
 <a class="cta" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download Windows Flash</a>
-<div class="meta">Free preview <b>•</b> One EXE <b>•</b> No install required</div>
+<div class="meta">Free preview <b>•</b> One EXE <b>•</b> No install required</div><a class="run-help" href="#smartscreen">Seeing “Windows protected your PC”? View first-run steps →</a>
 </div>
 <img src="power.svg" class="power" width="620" height="570" alt="" fetchpriority="high">
 </div></section>
@@ -51,7 +51,14 @@
 <details><summary>Can it fix a PC that keeps freezing or crashing?</summary><p>A scan can point to high resource use, low disk space or available driver updates. It can’t diagnose every crash, blue screen or hardware fault. Review each finding before you make a change.</p></details>
 <details><summary>What can I undo?</summary><p>You can re-enable startup apps and restore supported cache resets while the recovery copy exists. Regular cleanup and discarding a recovery copy can permanently remove files. Back up important data first.</p></details>
 <details><summary>What stays on the computer?</summary><p>Standard mode saves preferences and maintenance history locally. Technician mode keeps its notes in memory until you exit. Recovery files, driver backups, exported reports and system changes can remain in both modes.</p></details>
-<details><summary>What if Windows shows a security warning?</summary><p>This preview is unsigned. Check that you’re using the official GitHub release and compare the file’s SHA-256 hash with the <a href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt">published checksums</a>. Keep Windows security protections enabled. If you’re unsure, don’t run the file.</p></details>
+<details id="smartscreen"><summary>How do I run Windows Flash if SmartScreen appears?</summary>
+<p>This preview is unsigned. Windows may show “Windows protected your PC” and list an unknown publisher.</p>
+<p><strong>1. Verify the download.</strong> Use the official download above. Open PowerShell in the folder where you saved the file and run this command, adjusting the filename if needed.</p>
+<p><code>(Get-FileHash -LiteralPath .\WindowsFlash.exe -Algorithm SHA256).Hash</code></p>
+<p>Compare every character with the WindowsFlash.exe entry in the <a href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt">latest SHA-256 checksums</a>. A match confirms the file matches the release. It cannot guarantee safety.</p>
+<p><strong>2. Review the warning.</strong> If the hash matches and you trust the file, double-click it. If SmartScreen only says the app is unrecognized, select <strong>More info</strong>, confirm the app name is <strong>WindowsFlash.exe</strong>, then choose <strong>Run anyway</strong> if offered.</p>
+<p><strong>When to stop.</strong> Choose <strong>Don’t run</strong> if the hash differs, Windows detects malware or you’re unsure. If the option is missing or your organization blocks the app, contact your administrator. Keep Windows security protections enabled.</p>
+</details>
 </section></main>
 <footer><div class="wrap"><div class="links"><a href="#top" class="brand"><img width="32" height="32" src="flash.svg" alt="">Windows Flash</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/EULA.txt">License</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Privacy</a><a href="mailto:cybernaresh180@gmail.com">Support</a><a href="https://github.com/NareshKr3-hash/Windows-Flash">GitHub ↗</a></div>
 <p>© 2026 Naresh Kumar. All rights reserved. Windows Flash is independent and is not affiliated with Microsoft.</p></div></footer>
@@ -62,6 +69,16 @@ function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-
 menu.onclick=()=>toggle(!nav.classList.contains('open'));
 document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+const warning=document.getElementById('smartscreen');
+function showHelp(){
+  if(location.hash==='#smartscreen'){
+    warning.open=true;
+    warning.scrollIntoView();
+  }
+}
+document.querySelector('.run-help').addEventListener('click',()=>{warning.open=true});
+window.addEventListener('hashchange',showHelp);
+showHelp();
 </script>
 </body></html>
 

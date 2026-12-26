@@ -88,3 +88,8 @@ ol,.split{grid-template-columns:1fr;gap:28px}li:before{padding:0;margin:0 14px 0
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
 
 
+.run-help{display:inline-block;margin-top:12px;font-size:.91rem;color:var(--violet);text-decoration:underline;text-underline-offset:4px}
+.run-help:hover{color:var(--ink)}
+#smartscreen{scroll-margin-top:90px}
+#smartscreen code{display:block;padding:14px;border-radius:10px;background:#101b32;color:#a4eff4;overflow-wrap:anywhere;line-height:1.6;font-size:.9rem}
+#smartscreen strong{color:var(--ink)}
