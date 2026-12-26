@@ -37,7 +37,13 @@ Recovery copies, driver backups, exported reports and system changes can remain 
 
 **Before making changes:** Back up important files. Standard cleanup can permanently delete files. **Reset** keeps supported app caches in recovery until you discard them. Driver changes may require administrator permission or a restart.
 
+## First run and SmartScreen
+
+[View the step-by-step SmartScreen guide](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen). If the SHA-256 matches the official release, you trust the download and Windows only reports an unrecognized app, select **More info**, confirm **WindowsFlash.exe** and choose **Run anyway** if offered. Stop if a threat is detected, policy blocks the file or you are unsure.
+
 ## Updates and installation
+
+**Build 0.9.4.2** keeps **Fix selected** visible as you scroll through the scan report. Download the latest EXE again if you have 0.9.4. The title and update checker still show 0.9.4. Check **Properties → Details → File version** to confirm the patch.
 
 Open **About Windows Flash → Check for updates** for a manual version check. To upgrade an installed copy, close it, run the new download and choose **Install on this PC**. For standalone use, open the new EXE. If an older bookmark ends in WindowsFlashSetup.exe, use the download link above.
 
