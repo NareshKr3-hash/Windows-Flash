@@ -23,7 +23,7 @@ nav{gap:clamp(20px,3vw,43px);font-size:14px;font-weight:650;color:#454766}
 .copy{z-index:1}
 .badge,.meta,.cta{display:flex;align-items:center;width:fit-content}
 .badge{font-size:13px;color:#484287;border:1px solid #dddafb;background:#f1f0ff;border-radius:24px;padding:5px 13px;gap:8px;font-weight:700}
-.badge i{width:8px;height:8px;background:#6955e9;border-radius:100%;box-shadow:0 0 0 4px #e2defe;margin-right:4px}
+.badge i{width:8px;height:8px;background:#09865d;border-radius:100%;box-shadow:0 0 0 4px #d1f1e6;margin-right:4px}
 b{font-size:10px;opacity:.58}
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(49px,5.45vw,79px);font-weight:800;letter-spacing:-.043em;word-spacing:.026em;line-height:1.09;margin:23px 0}
