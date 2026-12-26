@@ -1,16 +1,16 @@
-﻿Windows Flash 0.9.2 | x64 preview
+Windows Flash 0.9.3 | x64 preview
+Copyright © 2026 Naresh Kumar. All rights reserved.
 
-Choose one edition
-* WindowsFlashSetup.exe installs for your Windows account, adds a Start menu entry and offers a desktop shortcut. Run newer Setup releases in place to upgrade. Use the Start menu uninstall entry or Installed apps to remove the program.
-* WindowsFlashPortable.exe runs directly without setup. Removing the executable does not remove saved history or recovery files.
+Download WindowsFlashSetup.exe for Windows 10 or 11 x64 with .NET Framework 4.8 or newer. Close Windows Flash before upgrading. The installer preserves local preferences, history and recovery data.
 
-Use x64 Windows 10 or 11 with .NET Framework 4.8 or newer. Close Windows Flash before upgrading or uninstalling. No start-at-login task or background service is installed.
-Review the license and privacy notice before use. Both editions include About, version information and manual update checks. Check for updates compares the version published on GitHub. New downloads are available at https://github.com/NareshKr3-hash/Windows-Flash/releases/latest. This check does not authenticate or run an installer.
+Select all in Free up space selects just that section. In App cache & recovery, Select all includes only eligible cache resets. Review the list before confirming Fix selected. Reset keeps the original until you discard it. Standard cleanup can permanently delete files.
 
-Both builds are unsigned previews. Use a trusted source and verify SHA256SUMS.txt against an independently trusted copy. Do not bypass Windows security warnings.
-Back up important files before making changes. Regular cleanup is permanent. Reset recovery covers only supported app caches. Updates and uninstall preserve %LOCALAPPDATA%\WindowsFlash, including recovery copies.
+App health remains read-only. Select groups to copy findings to the clipboard. Review paths for personal information before sharing. This selection never applies fixes.
 
-Publisher: Naresh Kumar
-Bangalore, India
-Support: cybernaresh180@gmail.com
+This release is distributed only through the installer. Share the official download link. The updated license prohibits unauthorized redistribution, resale and rebranding. Review the license and privacy notice before installation.
 
+Unsigned preview. Verify the source and back up important data before applying changes. Do not disable Windows security protections.
+
+Official releases https://github.com/NareshKr3-hash/Windows-Flash/releases
+Naresh Kumar, Bangalore, India
+Support cybernaresh180@gmail.com

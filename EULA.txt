@@ -1,13 +1,18 @@
-﻿WINDOWS FLASH | END USER LICENSE AGREEMENT
-Preview terms 1.0 for the installed and portable editions
+WINDOWS FLASH | END USER LICENSE AGREEMENT
+Preview terms 1.1 | Windows Flash 0.9.3
+Copyright © 2026 Naresh Kumar. All rights reserved.
 
 Please read before installing or using Windows Flash. The licensor is Naresh Kumar, Bangalore, India. Contact cybernaresh180@gmail.com for license questions. By choosing "I accept" you agree to these terms. If you disagree, decline and close Setup or the app. If accepting for an organization, you must have authority to bind it.
 
 1. Permission to use
-The licensor gives you a nonexclusive, royalty-free right to install, run and evaluate this preview on Windows computers you own or have permission to maintain, including authorized client devices. You may keep backup copies. You may share complete, unchanged preview copies with these terms and notices intact, free of charge. Each user must accept the terms. No ownership of the software transfers to you.
+The licensor gives you a nonexclusive, royalty-free right to install, run and evaluate this preview on Windows computers you own or have permission to maintain, including authorized client devices. You may keep backup copies. You may share the official GitHub download link. You may not redistribute copies of the software without prior written permission from Naresh Kumar. Each user must accept the terms. No ownership of the software transfers to you.
 
-2. Authorized use
-Do not use Windows Flash to access or change a computer without authorization. Do not misrepresent its source, remove rights notices, sell copies or distribute modified versions without permission. These restrictions do not limit rights that applicable law grants you. Third-party components and drivers remain subject to their own terms.
+2. Copyright and restrictions
+
+Naresh Kumar is the sole licensor and reserves all rights in the original Windows Flash software, documentation and branding that he owns. No license to use the Windows Flash name or logo for your own product is granted. Third-party works, components and trademarks belong to their respective owners.
+
+Unless Naresh Kumar first gives written permission, you may not sell, resell, rent, sublicense, bundle, repackage, rebrand, white-label, publish or distribute Windows Flash or any modified version, even free of charge. You may not claim authorship, offer it under another name, represent yourself as its publisher or remove or obscure copyright, license or attribution notices. Authorization to use the program on a client device does not authorize selling the program itself.
+Do not use Windows Flash to access or change a computer without authorization. These restrictions do not limit rights that applicable law grants you. Third-party components and drivers remain subject to their own terms.
 
 3. Important risks and your choices
 This is preview software. Results may be incomplete or incorrect. A finding alone does not mean a file or setting is safe to remove. Review each change and save your work. Back up important files and have a recovery plan before changing a system. Only proceed if you understand the action and have permission.
@@ -26,4 +31,5 @@ To the extent permitted by applicable law, the licensor is not liable for indire
 You may end this license by stopping use and removing your copies. Permission ends for a material breach that you fail to remedy within a reasonable time after notice. Terms on ownership, liability and mandatory rights continue where applicable. Revised terms will be presented for acceptance before they apply. If a provision is unenforceable, the remaining terms continue to the extent permitted by law.
 
 For licensing, privacy or support inquiries, contact Naresh Kumar at cybernaresh180@gmail.com. Windows Flash is an independent tool. Microsoft and device manufacturers do not sponsor or endorse it.
+
 
