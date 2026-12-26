@@ -1,0 +1,12 @@
+﻿WINDOWS FLASH | PRIVACY NOTICE
+Preview 0.9.2
+
+Windows Flash reads system and device details, running processes, installed programs, startup items, selected registry information, file metadata and cache data locally. Duplicate detection and cache verification can read file contents for hashing. Scans may reveal personal file names, paths or app names. Review reports before sharing.
+
+Preferences, license acceptance, maintenance history, driver exports and cache recovery data may remain under %LOCALAPPDATA%\WindowsFlash for this Windows account, even with the portable edition. Installed and portable editions share that folder. Recovery copies may contain sensitive data. Uninstalling leaves these files in place. Use Restore or Discard in Disk cleanup before removing any saved files you still need. Removing the data folder yourself can permanently erase backups and history.
+
+The app does not include advertising or an analytics service. Driver checks, downloads and installations use Windows Update and your configured Windows services. Windows and vendor uninstallers or installers may make their own network requests under their own policies. If .NET is missing, Setup can retrieve it from Microsoft after confirmation. Opening a local release file checks its version on this PC. A build configured for online version checks contacts its release host only when you ask. Network services may receive normal request information such as your IP address. This preview checks https://raw.githubusercontent.com/NareshKr3-hash/Windows-Flash/main/version.txt when you select Check for updates. GitHub processes this request under its own privacy policy at https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
+
+For privacy or data handling questions, contact Naresh Kumar, Bangalore, India at cybernaresh180@gmail.com. Do not send sensitive logs, recovery data or credentials with a support request.
+
+
