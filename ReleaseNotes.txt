@@ -1,7 +1,22 @@
-Windows Flash 1.0.0.8 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
+﻿Windows Flash 1.1.0.4 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-Driver center now checks the active driver directly with Windows before backup and after restore. This fixes a delay that could show the previous driver version after a successful change.
+New in Driver center
+
+• Update all counts devices with eligible updates from Windows Update, your PC maker (OEM) and supported component manufacturers. Each device counts once.
+• If a device has more than one eligible source, pick one or uncheck that device. A single eligible offer is selected for review. Flash never switches sources on its own.
+• Direct downloads show the device, source, version and bytes transferred. When the size is known, the bar shows the percentage downloaded. Verification and installation have separate status messages.
+• Flash can now find supported ZIP, CAB and 7z archives deeper inside a package. If a package cannot be read safely, Flash stops and explains why. It never launches the vendor installer.
+• Scan my PC and Driver center check Windows Update and supported PC maker and component catalogs together. Scanning only reads listings and file headers.
+• A yellow source button means Windows offered an eligible update or a live catalog listed a newer comparable version. Gray buttons open details. Dimmed options are unavailable. Review-only firmware, saved listings and unconfirmed results stay neutral.
+• Some AMD and Intel Wi-Fi releases use package numbers that cannot be compared directly to the installed driver. Review these individually. Direct sources support selected Intel graphics and Wi-Fi, NVIDIA GeForce and AMD Radeon RX devices.
+• Added support for selected Acer and Gigabyte models alongside ASUS, Dell, HP, Lenovo and MSI. Gigabyte models with multiple revisions require a verified match. MSI now checks its live support site directly without MSI Center or saved listings.
+• Acer, Gigabyte and MSI listings require a confirmed file size on the official server. Packages over 2 GB remain review only. Flash checks MSI’s package checksum when available. All three require signed driver files matching the exact hardware subsystem and listed version.
+• Choose Download from your PC maker to review a newer match. Flash rechecks the offer, verifies the package and confirms the matching signed driver version before offering installation. Unsupported installer formats stop safely. No setup wizard is run.
+• An Intel saved listing can be older than the latest release.
+• Direct installs require x64 Windows 10 build 19041 or later, 12 GB free on the system drive and administrator approval. Read the supplier’s terms before downloading. Review the actual driver version before backing up and installing. Only supported signed base drivers newer than your current one are eligible. Windows may run required driver components. Flash does not run the vendor setup wizard or install a vendor update utility.
+• Use Measure 30 sec before and after each change. Repeat the same workload. These readings show overall system activity. Standard remembers 12 readings per device on this PC. Technician clears readings on exit.
+• Direct installation is experimental. Testing used official metadata, local archives and already installed driver files. No live vendor package install or rollback was tested for this build.
 
 One WindowsFlash.exe runs at the native bitness of Windows. The same download includes a per-user installer. Both options require .NET Framework 4.8 or later.
 

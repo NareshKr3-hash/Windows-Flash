@@ -6,7 +6,16 @@
 
 Free to use · No sign-in · No usage tracking · Run from a folder or USB drive · Optional installation
 
-## What’s new in v1.0.0.8
+## What’s new in v1.1.0.4
+
+- **Compare driver sources.** Scan supported devices for offers from Windows Update, your PC maker (OEM) and Intel, NVIDIA or AMD. Yellow highlights indicate available updates. A gray button can still open details.
+- **Choose one version per device.** Driver center counts each eligible device once in **Update all**. If several sources offer an update, choose one or uncheck the device to skip it. Optional Windows drivers stay separate. Firmware and review-only items are excluded.
+- **Follow the download.** Direct downloads show the source, version, bytes received and percentage when the total size is known. You can switch tabs while the shared progress bar tracks the task.
+- **Review before installation.** Windows Flash checks supported archives without launching the vendor setup wizard. It checks every selected driver backup before the first installation. If verification fails, it stops.
+
+Supported catalogs cover selected Acer, ASUS, Dell, Gigabyte, HP, Lenovo and MSI models, Intel graphics and Wi-Fi, NVIDIA GeForce and AMD Radeon RX. Availability depends on the device and package. A scan checks listings without downloading a driver.
+
+## More tools for a slow PC
 
 - **One EXE** chooses the correct runtime for 32-bit or 64-bit Windows. Lightweight mode starts checked on 32-bit Windows and PCs with up to 4 GB of usable RAM. You can change it at launch.
 - **Select recommended** picks eligible Windows caches, closed-browser caches and supported app cache resets. You still review and confirm changes. Temporary files, the Recycle Bin, system cleanup, closing apps and disabling startup entries stay manual.
@@ -43,11 +52,13 @@ The scan can help narrow down a slowdown. It cannot determine the cause of every
 
 ## Compatibility and verification
 
-Designed for Windows 10 (x86 or x64) and Windows 11 (x64) with .NET Framework 4.8 or later. The Windows 10 x64 VM test covered installation, Lightweight mode, a real offline virtual display driver change, cancellation and restore across a restart. The 32-bit components passed under WOW64. Native 32-bit Windows and live Windows Update installations remain unverified for this build.
+Designed for Windows 10 (x86 or x64) and Windows 11 (x64) with .NET Framework 4.8 or later. Direct driver installation requires Windows 10 x64 build 19041 or later or Windows 11 x64, 12 GB of free space on the system drive and administrator approval.
+
+**Direct driver installation is experimental.** Tests used live catalog listings and local sample archives. Native 32-bit Windows, live driver installation and rollback with vendor packages remain unverified for this build. Some vendor archives may be unsupported.
 
 This is an **unsigned preview**. The in-app updater verifies a signed update manifest. The EXE itself has no publisher signature. See the [illustrated SmartScreen guide](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen) and [checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt). Stop if Windows reports a threat or you’re unsure.
 
-Windows Flash keeps scan results on the PC. Downloads, update checks and Windows services can contact GitHub or Microsoft. Read the [privacy notice](Privacy.txt) and [license](EULA.txt).
+Windows Flash keeps scan results on the PC. Driver scans may send model and operating system information to supported hardware suppliers. Downloads, app updates and Windows services can contact GitHub or Microsoft. Read the [privacy notice](Privacy.txt) and [license](EULA.txt).
 
 ## Support
 
