@@ -1,5 +1,5 @@
 ﻿WINDOWS FLASH | END USER LICENSE AGREEMENT
-Preview terms 1.2 | Windows Flash 1.1.0.4
+Preview terms 1.2 | Windows Flash 1.1.0.5
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
 Please read before installing or using Windows Flash. The licensor is Naresh Kumar, Bangalore, India. Contact cybernaresh180@gmail.com for license questions. By choosing "I accept" you agree to these terms. If you disagree, decline and close Setup or the app. If accepting for an organization, you must have authority to bind it.

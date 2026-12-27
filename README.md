@@ -6,7 +6,13 @@
 
 Free to use · No sign-in · No usage tracking · Run from a folder or USB drive · Optional installation
 
-## What’s new in v1.1.0.4
+## What’s new in v1.1.0.5
+
+**Using v1.1.0.4?** Open **Updates & license** in the lower left, choose **Check for updates**, then **Update to 1.1.0.5**. Confirm once Windows Flash verifies the download. A standalone copy restarts. An installed copy opens Setup to complete the upgrade.
+
+In **v1.1.0.5**, **Check for updates** is always visible in the left sidebar in both layouts. Keep using Windows Flash while it checks. If a newer release is available, a yellow update button appears. You choose when to download and install it. [See the two sidebars](https://nareshkr3-hash.github.io/Windows-Flash/#new).
+
+## Driver center
 
 - **Compare driver sources.** Scan supported devices for offers from Windows Update, your PC maker (OEM) and Intel, NVIDIA or AMD. Yellow highlights indicate available updates. A gray button can still open details.
 - **Choose one version per device.** Driver center counts each eligible device once in **Update all**. If several sources offer an update, choose one or uncheck the device to skip it. Optional Windows drivers stay separate. Firmware and review-only items are excluded.
@@ -46,7 +52,7 @@ The scan can help narrow down a slowdown. It cannot determine the cause of every
 
 ## Updates and recovery
 
-- **Already using v0.9.4.3 or later?** Open **Updates & license → Check for updates** and choose **Update**. A standalone copy needs a writable folder. If you have an older release, close it and open the new download. Choose **Install on this PC** for an optional per-user installation or upgrade.
+- **App updates** require a writable folder for a standalone copy. Versions v0.9.4.3 through v1.1.0.4 have **Check for updates** under **Updates & license**. For earlier releases, close the app and open the new download. Choose **Install on this PC** for an optional per-user installation or upgrade.
 - **Drivers** are backed up and verified before installation. If an export times out, the batch stops before installing drivers. Restore requires the original device, a newer installed version, a verified backup and the matching package still in Windows. It does not create a Windows restore point. Some changes need administrator approval or a restart.
 - **Performance** can restore the latest saved profile or power-plan change. Supported cache resets have their own recovery copies. Discarding a recovery copy, ordinary cleanup and Windows updates are outside profile recovery.
 

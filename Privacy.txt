@@ -1,5 +1,5 @@
 ﻿WINDOWS FLASH | PRIVACY NOTICE
-Local preview 1.1.0.4
+Local preview 1.1.0.5
 
 At launch Windows Flash reads Windows architecture and usable physical memory locally to select a compatible runtime and suggest Lightweight mode. Your Lightweight mode choice lasts for the session.
 

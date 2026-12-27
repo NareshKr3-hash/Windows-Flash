@@ -1,7 +1,12 @@
-﻿Windows Flash 1.1.0.4 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
+﻿Windows Flash 1.1.0.5 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-New in Driver center
+New in Windows Flash 1.1.0.5
+
+• Select Check for updates in the left sidebar to check for a new version of Windows Flash. You can switch tabs while it checks. If a newer version is available, select Update to download and verify it, then confirm before installation.
+• About Windows Flash still has the license, privacy notice, release notes and a shortcut to the same update check. Maintenance and Driver center handle Windows and driver updates separately.
+
+Driver center
 
 • Update all counts devices with eligible updates from Windows Update, your PC maker (OEM) and supported component manufacturers. Each device counts once.
 • If a device has more than one eligible source, pick one or uncheck that device. A single eligible offer is selected for review. Flash never switches sources on its own.
