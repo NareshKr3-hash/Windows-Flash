@@ -34,6 +34,22 @@ p{color:var(--muted)}
 .cta:hover{color:white;transform:translateY(-2px);box-shadow:0 12px 30px -6px #5841de91}
 .meta{font-size:13px;gap:9px;margin-top:17px;color:#565d7a;font-weight:550}
 .power{width:107%;height:auto;position:absolute;max-width:55%;left:48%;top:50%;transform:translateY(-49%);pointer-events:none}
+.demo{width:100%;min-width:0;position:relative;border-radius:clamp(16px,2vw,26px);background:#080d22;box-shadow:0 0 0 6px #ffffff9c,0 26px 54px -18px #38308373;scroll-margin-top:30px}
+.demo video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:inherit}
+.watch{position:absolute;inset:0;width:100%;padding:0 6.6% 6%;border:0;border-radius:inherit;background:transparent;cursor:pointer;font:inherit;color:#151a3c}
+.watch:not([hidden]){display:flex;align-items:flex-end}
+.watch span{display:flex;align-items:center;gap:10px;border-radius:40px;background:white;padding:12px 18px 12px 15px;font-size:15px;line-height:1.2;font-weight:800;box-shadow:0 4px 20px #080d2240}
+.watch svg{color:var(--violet)}
+.watch small{padding-left:10px;border-left:1px solid #d6d6e6;color:var(--muted);font-weight:650;font-size:13px}
+.watch:is(:hover,:focus-visible) span{background:#fff1ad}
+@media(min-width:761px){.intro .copy{padding-right:6%}}
+@media(max-width:760px){.demo{max-width:550px;margin:34px auto 48px}}
+@media(max-width:520px),(min-width:761px) and (max-width:980px){
+ .demo{box-shadow:0 0 0 4px #ffffff9c,0 18px 38px -14px #38308373}
+ .watch span{font-size:13px;gap:7px;padding:9px 12px}
+ .watch svg{width:15px;height:15px}
+ .watch small{font-size:12px;padding-left:7px}
+}
 .block{padding:86px 0}
 .heading{text-align:center;margin-bottom:44px}
 .heading span,.split span{color:var(--violet);text-transform:uppercase;letter-spacing:.15em;font-size:13px;font-weight:800}

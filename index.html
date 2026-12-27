@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="flash.svg">
 <link rel="preload" href="jakarta.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1107g">
+<link rel="stylesheet" href="style.css?v=1107video">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -39,6 +39,16 @@
     "@type": "Thing",
     "name": "Windows Flash",
     "url": "https://nareshkr3-hash.github.io/Windows-Flash/"
+  },
+  "video": {
+    "@type": "VideoObject",
+    "name": "Windows Flash in 30 seconds",
+    "description": "See how to choose startup apps, clear temporary files and browser caches, and compare driver updates with Windows Flash.",
+    "thumbnailUrl": "https://nareshkr3-hash.github.io/Windows-Flash/windows-flash-promo.jpg",
+    "contentUrl": "https://nareshkr3-hash.github.io/Windows-Flash/windows-flash-promo.mp4",
+    "uploadDate": "2026-12-27",
+    "duration": "PT30S",
+    "inLanguage": "en"
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
@@ -66,7 +76,15 @@
 <div class="compat">One EXE for Windows 10 (32/64-bit) and 11 (64-bit). <a href="#compatibility">Requirements</a></div>
 <a class="run-help" href="#smartscreen">Seeing “Windows protected your PC”? View first-run steps →</a>
 </div>
-<img src="power.svg" class="power" width="620" height="570" alt="" fetchpriority="high">
+<div class="demo" id="video">
+  <video id="promo" aria-label="Windows Flash in 30 seconds" width="1920" height="1080" controls playsinline preload="none" poster="windows-flash-promo.jpg" src="windows-flash-promo.mp4">
+    <track kind="captions" label="English" srclang="en" src="windows-flash-promo.vtt">
+    <a href="windows-flash-promo.mp4">Watch the Windows Flash video</a>
+  </video>
+  <button class="watch" type="button" aria-controls="promo" aria-label="Play the Windows Flash video, 30 seconds" hidden>
+    <span><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8c0-1.4 1.5-2.3 2.8-1.6l12 7.2a1.86 1.86 0 0 1 0 3.2l-12 7.2A1.86 1.86 0 0 1 6 19.2z"/></svg>Watch video <small>0:30</small></span>
+  </button>
+</div>
 </div></section>
 <section id="features" class="wrap block">
 <div class="heading"><span>Features</span><h2>What’s slowing down your PC?</h2><p>Windows Flash brings cleanup and performance checks together in one free optimization tool for Windows 10 and 11.</p></div>
@@ -149,6 +167,17 @@
 <footer><div class="wrap"><div class="links"><a href="#top" class="brand"><img width="32" height="32" src="flash.svg" alt="">Windows Flash</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/EULA.txt">License</a><a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Privacy</a><a href="mailto:cybernaresh180@gmail.com">Support</a><a href="https://github.com/NareshKr3-hash/Windows-Flash">GitHub ↗</a></div>
 <p>© 2026 Naresh Kumar. All rights reserved. Windows Flash is independent and is not affiliated with Microsoft.</p></div></footer>
 <script>
+const promo=document.getElementById('promo'), watch=document.querySelector('.watch');
+if(promo.canPlayType('video/mp4')){
+  promo.controls=false;
+  watch.hidden=false;
+  watch.addEventListener('click',()=>{
+    watch.hidden=true;
+    promo.controls=true;
+    promo.focus({preventScroll:true});
+    promo.play().catch(()=>{ /* Keep native controls available for retry. */ });
+  });
+}
 const menu=document.querySelector('.menu'), nav=document.querySelector('nav');
 menu.hidden=false;
 function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open))}
