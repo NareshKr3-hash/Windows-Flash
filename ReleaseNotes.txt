@@ -1,7 +1,14 @@
-﻿Windows Flash 1.1.0.6 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
+﻿Windows Flash 1.1.0.7 | Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-New in Windows Flash 1.1.0.6
+New in Windows Flash 1.1.0.7
+
+• Overview and Disk cleanup check that each file is gone before counting it as removed. Browser results include a fresh reading of the scanned cache folders.
+• If files are in use, changed or could not be verified, the results explain what was skipped. Close the browser before scanning and keep it closed through cleanup.
+• Stop cleanup or close the window to skip remaining work. Changes already made remain in place. During Windows servicing, Stop waiting leaves Windows to finish its current task.
+• Disk cleanup shows progress and keeps the last result visible while it refreshes.
+
+App updates in Windows Flash 1.1.0.6
 
 • When Windows Flash opens, it checks GitHub for a newer app version in the background. You can start using the app right away.
 • If an update is available, a yellow Update to button appears in the left sidebar. Select it when you’re ready to download. Windows Flash verifies the download and asks for confirmation before installing.
@@ -59,7 +66,7 @@ Performance and recovery
 Standalone and installed copies
 Run WindowsFlash.exe from a local folder or USB drive. Select Install on this PC for a per-user install. Standard stores preferences and history locally. Technician session notes are cleared at exit. Export your service report before closing. Backups, recovery files, exported reports and system changes can remain.
 
-This unsigned local build requires .NET Framework 4.8 or later. The signed update manifest verifies Windows Flash packages separately from Windows publisher trust. No performance increase is guaranteed.
+This unsigned build requires .NET Framework 4.8 or later. The signed update manifest verifies Windows Flash packages separately from Windows publisher trust. No performance increase is guaranteed.
 
 Naresh Kumar, Bangalore, India
 cybernaresh180@gmail.com

@@ -6,11 +6,16 @@
 
 Free to use · No sign-in · No usage tracking · Run from a folder or USB drive · Optional installation
 
-## What’s new in v1.1.0.6
+## What’s new in v1.1.0.7
 
-**Using v1.1.0.5?** Select **Check for updates** in the left sidebar, then the yellow **Update to 1.1.0.6** button. Confirm once Windows Flash verifies the download. A standalone copy restarts. An installed copy opens Setup to complete the upgrade.
+- **See what was removed.** Overview and Disk cleanup verify each file before counting it as removed. The results explain why files were skipped and show how much remains in the browser cache folders Windows Flash checked.
+- **Stop cleanup safely.** Watch the file count as cleanup runs. Select **Stop cleanup** or close the window to skip the remaining work. Changes already made stay in place. If Windows is handling a system task, **Stop waiting** lets it continue in the background.
 
-In **v1.1.0.6**, Windows Flash checks GitHub for the latest app version once when the main window opens. Keep using the app while it checks. A yellow button appears only when a newer version is available. You choose when to download it and confirm before installation. Offline? You can use **Check for updates** later. [See the illustrated upgrade guide](https://nareshkr3-hash.github.io/Windows-Flash/#new).
+Close your browser before scanning and keep it closed until you’ve checked the results. Reopening the browser can create new cache files.
+
+### Update from v1.1.0.6
+
+Open Windows Flash while online. It checks for updates at launch. If it’s already open, select **Check for updates** in the left sidebar. Choose the yellow **Update to 1.1.0.7** button and confirm after the download is verified. Standalone copies restart. Installed copies open Setup to finish the upgrade. [See the illustrated upgrade guide](https://nareshkr3-hash.github.io/Windows-Flash/#new).
 
 ## Driver center
 
