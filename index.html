@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#f7f8ff">
 <link rel="icon" href="flash.svg">
 <link rel="preload" href="jakarta.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1008-2">
+<link rel="stylesheet" href="style.css?v=1104">
 </head>
 <body id="top">
 <header><div class="wrap bar">
@@ -21,7 +21,7 @@
 <main>
 <section class="hero"><div class="wrap intro">
 <div class="copy">
-<div class="badge"><i></i>v1.0.0.8 <b>·</b> Windows 10 &amp; 11</div>
+<div class="badge"><i></i>v1.1.0.4 <b>·</b> Windows 10 &amp; 11</div>
 <h1>Give your PC a<br><em>fresh start.</em></h1>
 <p>Slow startup, freezing apps or a full drive? See what’s slowing you down and choose what to fix.</p>
 <a id="download" class="cta" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download Windows Flash</a>
@@ -41,11 +41,11 @@
 <article><div class="icon c5"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 7h12l-1 14H7L6 7ZM4 7h16M9 7V3h6v4m-5 4v6m4-6v6"/></svg></div><h3>Remove unused apps</h3><p>Review installed programs and start their uninstallers from one place.</p></article></div>
 </section>
 <section id="new" class="wrap split update-feature">
-<div><span>New in v1.0.0.8</span><h2>See exactly which driver you’re restoring.</h2>
-<p>Driver center now checks the version Windows is using, even right after a change. It verifies a backup before installing an eligible driver.</p>
-<p>If something goes wrong, open <strong>Restore drivers</strong> to compare versions. You can restore one device if Windows still has the matching package.</p>
-<a class="changes-link" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/tag/v1.0.0.8">See all changes in v1.0.0.8 →</a></div>
-<div class="driver-dialog"><img src="restore.png" width="660" height="394" alt="Windows Flash confirms the installed and saved driver versions before restoring a virtual display adapter." loading="lazy"></div>
+<div><span>New in v1.1.0.4</span><h2>Choose where your driver comes from.</h2>
+<p>Compare offers from Windows Update, your PC maker and Intel, NVIDIA or AMD on supported devices. <strong>Update all</strong> counts each device once.</p>
+<p>If several sources offer a driver, pick one or skip that device. Follow the download progress and review the verified versions. Windows Flash checks every backup before installing the first update.</p>
+<a class="changes-link" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/tag/v1.1.0.4">See all changes in v1.1.0.4 →</a></div>
+<div class="driver-dialog"><img src="driver-sources.png" width="680" height="550" alt="Example driver selection with Windows Update, MSI and Intel versions for the same graphics device." loading="lazy"></div>
 </section>
 <section id="how"><div class="wrap block">
 <div class="heading"><span>How it works</span><h2>You decide what changes.</h2>
@@ -71,12 +71,13 @@
 <section id="modes" class="wrap block split"><div><span>Choose a mode</span><h2>Your PC or a service visit?</h2><h3>Standard</h3><p>Keep your preferred layout and maintenance history on your own Windows account.</p><h3>Technician</h3><p>Work on a PC you’re authorized to service. Export a report if needed. Session notes clear when you close the app.</p><h3>Lightweight mode</h3><p>Use fewer resources in either mode. It starts checked on 32-bit Windows and PCs with up to 4 GB of usable RAM. You can change it at launch.</p></div>
 <img src="modes.png?v=1008" width="710" height="488" loading="lazy" alt="Lightweight mode recommended on a PC with 2.5 GB of RAM, above Start Standard and Start Technician."></section>
 <section id="faq" class="wrap block"><div class="heading"><span>FAQ</span><h2>Before you start</h2></div>
-<details id="compatibility"><summary>Will it run on my PC?</summary><p>Windows Flash is designed for Windows 10 (32-bit or 64-bit) and Windows 11 (64-bit) with .NET Framework 4.8 or later. The same EXE detects the Windows architecture automatically.</p><p>We tested installation, Lightweight mode and offline driver recovery on a Windows 10 64-bit virtual machine. The 32-bit components passed on 64-bit Windows. A full 32-bit Windows installation and live Windows Update installs remain unverified for v1.0.0.8.</p></details>
+<details id="compatibility"><summary>Will it run on my PC?</summary><p>Windows Flash is designed for Windows 10 (32-bit or 64-bit) and Windows 11 (64-bit) with .NET Framework 4.8 or later. The same EXE detects the Windows architecture automatically.</p><p>Direct driver downloads require 64-bit Windows 10 build 19041 or later, or Windows 11 x64, with 12 GB free on the system drive. Native 32-bit Windows and live driver installations remain unverified for this release.</p></details>
 <details><summary>Do I need to install Windows Flash?</summary><p>No. Open WindowsFlash.exe from your Downloads folder or a USB drive. If you want a Start menu shortcut, choose Install on this PC in the app. The setup wizard is included.</p></details>
 <details><summary>Can it fix a PC that keeps freezing or crashing?</summary><p>A scan can point to high resource use, low disk space or available driver updates. It can’t diagnose every crash, blue screen or hardware fault. Review each finding before you make a change.</p></details>
+<details><summary>Which driver sources can I use?</summary><p>Driver center checks Windows Update and, on supported models, Acer, ASUS, Dell, Gigabyte, HP, Lenovo or MSI. It can also check selected Intel graphics and Wi-Fi devices, NVIDIA GeForce and AMD Radeon RX graphics.</p><p>Direct installation is experimental. If Windows Flash can’t verify a package, it stops. You can review another source if one is available. Optional Windows drivers stay out of <strong>Update all</strong>, and firmware stays review-only.</p></details>
 <details><summary>What can I undo?</summary><p>You can re-enable startup apps, restore supported cache resets and undo saved performance settings. Driver restore requires a verified backup and the matching package in Windows. Regular cleanup can permanently delete files. Back up important data first.</p></details>
 <details><summary>How do I update Windows Flash?</summary><p>On v0.9.4.3 or later, open <strong>Updates &amp; license</strong>, choose <strong>Check for updates</strong> and then <strong>Update</strong>. For older versions, close the app and open the new download. Choose <strong>Install on this PC</strong> to upgrade an installed copy.</p></details>
-<details><summary>Does Windows Flash collect my data?</summary><p>There’s no account, advertising or usage tracking. Windows Flash reads system information on your PC to create your report. Standard mode saves your preferences and maintenance history locally. Technician mode clears session notes when you exit. Backups, recovery files and reports you save can remain on the PC.</p><p>Downloads and update checks can contact GitHub or Windows Update. Those services may receive network information such as your IP address. <a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Read the privacy notice</a>.</p></details>
+<details><summary>Does Windows Flash collect my data?</summary><p>There’s no account, advertising or usage tracking. Windows Flash reads system information on your PC to create your report. Standard mode saves your preferences and maintenance history locally. Technician mode clears session notes when you exit. Backups, recovery files and reports you save can remain on the PC.</p><p>Scans can contact Windows Update, your PC maker and component manufacturers to check driver listings. Requests may include your model and Windows version. App updates use GitHub. These services can receive your IP address. <a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Read the privacy notice</a>.</p></details>
 <details id="checksum"><summary>Optional • How can I verify the download?</summary>
 <p>You can compare the file’s digital fingerprint with the one published on GitHub. Open PowerShell in the folder where you saved the file and run this command, adjusting the filename if needed.</p>
 <p><code>(Get-FileHash -LiteralPath .\WindowsFlash.exe -Algorithm SHA256).Hash</code></p>
