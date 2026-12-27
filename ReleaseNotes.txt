@@ -1,9 +1,11 @@
-﻿Windows Flash 1.1.0.5 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
+﻿Windows Flash 1.1.0.6 | Local release candidate • Windows 10 (32-bit or 64-bit) and Windows 11 (x64)
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
-New in Windows Flash 1.1.0.5
+New in Windows Flash 1.1.0.6
 
-• Select Check for updates in the left sidebar to check for a new version of Windows Flash. You can switch tabs while it checks. If a newer version is available, select Update to download and verify it, then confirm before installation.
+• When Windows Flash opens, it checks GitHub for a newer app version in the background. You can start using the app right away.
+• If an update is available, a yellow Update to button appears in the left sidebar. Select it when you’re ready to download. Windows Flash verifies the download and asks for confirmation before installing.
+• If you’re offline, the app opens normally. Select Check for updates to try again later.
 • About Windows Flash still has the license, privacy notice, release notes and a shortcut to the same update check. Maintenance and Driver center handle Windows and driver updates separately.
 
 Driver center

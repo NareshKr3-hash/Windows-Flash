@@ -6,11 +6,11 @@
 
 Free to use · No sign-in · No usage tracking · Run from a folder or USB drive · Optional installation
 
-## What’s new in v1.1.0.5
+## What’s new in v1.1.0.6
 
-**Using v1.1.0.4?** Open **Updates & license** in the lower left, choose **Check for updates**, then **Update to 1.1.0.5**. Confirm once Windows Flash verifies the download. A standalone copy restarts. An installed copy opens Setup to complete the upgrade.
+**Using v1.1.0.5?** Select **Check for updates** in the left sidebar, then the yellow **Update to 1.1.0.6** button. Confirm once Windows Flash verifies the download. A standalone copy restarts. An installed copy opens Setup to complete the upgrade.
 
-In **v1.1.0.5**, **Check for updates** is always visible in the left sidebar in both layouts. Keep using Windows Flash while it checks. If a newer release is available, a yellow update button appears. You choose when to download and install it. [See the two sidebars](https://nareshkr3-hash.github.io/Windows-Flash/#new).
+In **v1.1.0.6**, Windows Flash checks GitHub for the latest app version once when the main window opens. Keep using the app while it checks. A yellow button appears only when a newer version is available. You choose when to download it and confirm before installation. Offline? You can use **Check for updates** later. [See the illustrated upgrade guide](https://nareshkr3-hash.github.io/Windows-Flash/#new).
 
 ## Driver center
 
@@ -64,7 +64,7 @@ Designed for Windows 10 (x86 or x64) and Windows 11 (x64) with .NET Framework 4.
 
 This is an **unsigned preview**. The in-app updater verifies a signed update manifest. The EXE itself has no publisher signature. See the [illustrated SmartScreen guide](https://nareshkr3-hash.github.io/Windows-Flash/#smartscreen) and [checksums](https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/SHA256SUMS.txt). Stop if Windows reports a threat or you’re unsure.
 
-Windows Flash keeps scan results on the PC. Driver scans may send model and operating system information to supported hardware suppliers. Downloads, app updates and Windows services can contact GitHub or Microsoft. Read the [privacy notice](Privacy.txt) and [license](EULA.txt).
+Windows Flash keeps scan results on the PC. Driver scans may send model and operating system information to supported hardware suppliers. The automatic version check in Standard and Technician modes can share your IP address and current Windows Flash version with GitHub and its release hosts. Windows services may contact Microsoft. Read the [privacy notice](Privacy.txt) and [license](EULA.txt).
 
 ## Support
 

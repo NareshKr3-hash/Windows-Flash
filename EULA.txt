@@ -1,5 +1,5 @@
 ﻿WINDOWS FLASH | END USER LICENSE AGREEMENT
-Preview terms 1.2 | Windows Flash 1.1.0.5
+Preview terms 1.2 | Windows Flash 1.1.0.6
 Copyright © 2026 Naresh Kumar. All rights reserved.
 
 Please read before installing or using Windows Flash. The licensor is Naresh Kumar, Bangalore, India. Contact cybernaresh180@gmail.com for license questions. By choosing "I accept" you agree to these terms. If you disagree, decline and close Setup or the app. If accepting for an organization, you must have authority to bind it.
@@ -20,7 +20,7 @@ This is preview software. Results may be incomplete or incorrect. A finding alon
 Cleanup and uninstall operations can permanently remove files, settings and software. Emptying the Recycle Bin can affect multiple drives. Closing apps can lose unsaved work. Startup changes can affect sign-in. Driver updates can interrupt networking, require a restart, cause incompatibility or prevent normal startup. Some operations affect other users. App cache recovery applies only to supported Reset operations. Saved copies can become unusable. Discard is permanent. No complete rollback is promised.
 
 4. Data and connections
-Read the included Privacy Notice for local storage, Windows services and optional update checks. Protect any reports and recovery copies you share. Uninstalling the app does not undo previous actions or automatically erase saved data.
+Read the included Privacy Notice for local storage, Windows services and app update checks at launch or on request. Protect any reports and recovery copies you share. Uninstalling the app does not undo previous actions or automatically erase saved data.
 
 5. Warranty and liability
 To the extent permitted by applicable law, this preview is supplied as available and as is, without additional express or implied warranties of fitness, merchantability or uninterrupted operation. No particular performance improvement, compatibility, error-free scan or recovery result is promised.
