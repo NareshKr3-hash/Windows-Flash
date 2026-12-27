@@ -9,19 +9,19 @@
 <meta name="theme-color" content="#f7f8ff">
 <link rel="icon" href="flash.svg">
 <link rel="preload" href="jakarta.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1104">
+<link rel="stylesheet" href="style.css?v=1105">
 </head>
 <body id="top">
 <header><div class="wrap bar">
 <a href="#top" class="brand"><img width="39" height="39" src="flash.svg" alt="">Windows Flash</a>
-<nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#how">How it works</a><a href="#modes">Modes</a><a href="#faq">FAQ</a></nav>
+<nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#new">Updates</a><a href="#how">How it works</a><a href="#modes">Modes</a><a href="#faq">FAQ</a></nav>
 <a class="release" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest">Release notes <span aria-hidden="true">↗</span></a>
 <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav" hidden><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 <main>
 <section class="hero"><div class="wrap intro">
 <div class="copy">
-<div class="badge"><i></i>v1.1.0.4 <b>·</b> Windows 10 &amp; 11</div>
+<a class="badge" href="#new" aria-label="See what’s new in Windows Flash v1.1.0.5 for Windows 10 and 11"><i></i>v1.1.0.5 <b>·</b> Windows 10 &amp; 11</a>
 <h1>Give your PC a<br><em>fresh start.</em></h1>
 <p>Slow startup, freezing apps or a full drive? See what’s slowing you down and choose what to fix.</p>
 <a id="download" class="cta" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/latest/download/WindowsFlash.exe"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download Windows Flash</a>
@@ -40,11 +40,23 @@
 <article><div class="icon c4"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8m-2-8V4m0 6h6m3-3v6l3 2"/></svg></div><h3>Reset app caches</h3><p>Move supported app caches into recovery. Restore a saved copy or discard it to reclaim space.</p></article>
 <article><div class="icon c5"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 7h12l-1 14H7L6 7ZM4 7h16M9 7V3h6v4m-5 4v6m4-6v6"/></svg></div><h3>Remove unused apps</h3><p>Review installed programs and start their uninstallers from one place.</p></article></div>
 </section>
-<section id="new" class="wrap split update-feature">
-<div><span>New in v1.1.0.4</span><h2>Choose where your driver comes from.</h2>
+<section id="new" class="app-updates"><div class="wrap block">
+<div class="heading"><span>New in v1.1.0.5</span><h2>Update Windows Flash from the app.</h2>
+<p>Find your version at the bottom of the left sidebar.</p></div>
+<div class="update-steps">
+<article><img src="update-1.1.0.4.png" width="388" height="340" alt="The Updates &amp; license link below version 1.1.0.4." loading="lazy">
+<div><h3>Using v1.1.0.4?</h3><p>Open <strong>Updates &amp; license</strong> and select <strong>Check for updates</strong>. Choose <strong>Update to 1.1.0.5</strong>, then confirm once the download is verified.</p></div></article>
+<article><img src="update-1.1.0.5.png" width="388" height="340" alt="The new Check for updates button above About Windows Flash in version 1.1.0.5." loading="lazy">
+<div><h3>On v1.1.0.5</h3><p>Select <strong>Check for updates</strong> right in the sidebar. Keep using the app while it checks. A yellow update button appears when a newer release is available.</p></div></article>
+</div>
+<p class="update-note">Standalone copies restart after you approve the update. Installed copies open Setup to finish the upgrade.</p>
+<a class="changes-link" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/tag/v1.1.0.5">See all changes in v1.1.0.5 →</a>
+</div></section>
+<section id="drivers" class="wrap split update-feature">
+<div><span>Driver center</span><h2>Choose where your driver comes from.</h2>
 <p>Compare offers from Windows Update, your PC maker and Intel, NVIDIA or AMD on supported devices. <strong>Update all</strong> counts each device once.</p>
 <p>If several sources offer a driver, pick one or skip that device. Follow the download progress and review the verified versions. Windows Flash checks every backup before installing the first update.</p>
-<a class="changes-link" href="https://github.com/NareshKr3-hash/Windows-Flash/releases/tag/v1.1.0.4">See all changes in v1.1.0.4 →</a></div>
+</div>
 <div class="driver-dialog"><img src="driver-sources.png" width="680" height="550" alt="Example driver selection with Windows Update, MSI and Intel versions for the same graphics device." loading="lazy"></div>
 </section>
 <section id="how"><div class="wrap block">
@@ -76,7 +88,7 @@
 <details><summary>Can it fix a PC that keeps freezing or crashing?</summary><p>A scan can point to high resource use, low disk space or available driver updates. It can’t diagnose every crash, blue screen or hardware fault. Review each finding before you make a change.</p></details>
 <details><summary>Which driver sources can I use?</summary><p>Driver center checks Windows Update and, on supported models, Acer, ASUS, Dell, Gigabyte, HP, Lenovo or MSI. It can also check selected Intel graphics and Wi-Fi devices, NVIDIA GeForce and AMD Radeon RX graphics.</p><p>Direct installation is experimental. If Windows Flash can’t verify a package, it stops. You can review another source if one is available. Optional Windows drivers stay out of <strong>Update all</strong>, and firmware stays review-only.</p></details>
 <details><summary>What can I undo?</summary><p>You can re-enable startup apps, restore supported cache resets and undo saved performance settings. Driver restore requires a verified backup and the matching package in Windows. Regular cleanup can permanently delete files. Back up important data first.</p></details>
-<details><summary>How do I update Windows Flash?</summary><p>On v0.9.4.3 or later, open <strong>Updates &amp; license</strong>, choose <strong>Check for updates</strong> and then <strong>Update</strong>. For older versions, close the app and open the new download. Choose <strong>Install on this PC</strong> to upgrade an installed copy.</p></details>
+<details><summary>How do I update Windows Flash?</summary><p>On v1.1.0.5, select <strong>Check for updates</strong> in the left sidebar. On v0.9.4.3 through v1.1.0.4, open <strong>Updates &amp; license</strong> first. When an update appears, choose the new version and confirm after verification. <a href="#new">See both sidebar layouts</a>.</p><p>Standalone copies need a writable folder. Installed copies open Setup. If you’re using an earlier version, close the app and open the latest download. Choose <strong>Install on this PC</strong> to upgrade an installed copy.</p></details>
 <details><summary>Does Windows Flash collect my data?</summary><p>There’s no account, advertising or usage tracking. Windows Flash reads system information on your PC to create your report. Standard mode saves your preferences and maintenance history locally. Technician mode clears session notes when you exit. Backups, recovery files and reports you save can remain on the PC.</p><p>Scans can contact Windows Update, your PC maker and component manufacturers to check driver listings. Requests may include your model and Windows version. App updates use GitHub. These services can receive your IP address. <a href="https://github.com/NareshKr3-hash/Windows-Flash/blob/main/Privacy.txt">Read the privacy notice</a>.</p></details>
 <details id="checksum"><summary>Optional • How can I verify the download?</summary>
 <p>You can compare the file’s digital fingerprint with the one published on GitHub. Open PowerShell in the folder where you saved the file and run this command, adjusting the filename if needed.</p>
